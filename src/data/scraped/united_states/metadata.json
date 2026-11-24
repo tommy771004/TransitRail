@@ -4,24 +4,17 @@
   "source": "MBTA V3 API schedules",
   "sourceUrl": "https://api-v3.mbta.com",
   "sourceTier": "A",
-  "fetchedAt": "2026-11-23T02:42:08.873Z",
-  "builtAt": "2026-11-23T02:42:08.972Z",
-  "recordCount": 11409,
+  "fetchedAt": "2026-11-24T06:10:51.285Z",
+  "builtAt": "2026-11-24T06:13:25.821Z",
+  "recordCount": 11391,
   "routeCount": 8,
-  "successRate": 0.9861,
-  "failedRoutes": [
-    {
-      "origin": "Boston College",
-      "destination": "Park Street",
-      "error": "MBTA Trip Planner did not settle for 11:55 (11:55 am). Page state: Trip Planner From Swap origin and destination locations To When Now Leave at Arrive by 1 2 3 4 5 6 7 8 9 10 11 12 00 05 10 15 20 25 30 35 40 45 50 55 AM PM Modes All modes Prefer accessible routes Trips from Boston College to Park Street Leaving at 11:55 am on Friday, November 27th Please try again or send us feedback at mbta.com/customer-support A B MapLibre | © OpenStreetMap"
-    }
-  ],
+  "successRate": 1,
+  "failedRoutes": [],
   "coverage": {
     "verifiedRoutes": 8,
     "emptyRoutes": 0,
     "unverifiedRoutes": 0,
     "serviceDates": [
-      "2026-11-23",
       "2026-11-24",
       "2026-11-25",
       "2026-11-26",
@@ -29,90 +22,91 @@
       "2026-11-28",
       "2026-11-29",
       "2026-11-30",
-      "2026-12-01"
+      "2026-12-01",
+      "2026-12-02"
     ]
   },
-  "checksum": "7b56b06aa110e15e32024d94f1b6864c1c949a7c61fbdad0867c26397d058961",
+  "checksum": "311622aacfc72a7370dc7234c178f59c9ed5175cac6ad3f0449f489d222b180f",
   "artifactVersion": 2,
   "routes": [
     {
       "origin": "Andrew",
       "destination": "Park Street",
-      "resultCount": 1933,
-      "date": "2026-11-23..2026-12-01",
+      "resultCount": 1927,
+      "date": "2026-11-24..2026-12-02",
       "sourceId": "us-mbta-v3",
       "completeness": "full-timetable",
-      "fetchedAt": "2026-11-23T02:07:01.368Z",
+      "fetchedAt": "2026-11-24T05:45:03.153Z",
       "verified": true
     },
     {
       "origin": "Boston College",
       "destination": "Park Street",
-      "resultCount": 304,
-      "date": "2026-11-23..2026-12-01",
+      "resultCount": 303,
+      "date": "2026-11-24..2026-12-02",
       "sourceId": "us-mbta-journey-planner-web",
       "completeness": "full-timetable",
-      "fetchedAt": "2026-11-23T02:42:08.873Z",
+      "fetchedAt": "2026-11-24T06:10:51.285Z",
       "verified": true
     },
     {
       "origin": "Harvard",
       "destination": "Logan International Airport",
-      "resultCount": 1933,
-      "date": "2026-11-23..2026-12-01",
+      "resultCount": 1927,
+      "date": "2026-11-24..2026-12-02",
       "sourceId": "us-mbta-v3",
       "completeness": "full-timetable",
-      "fetchedAt": "2026-11-23T02:06:04.274Z",
+      "fetchedAt": "2026-11-24T05:45:02.474Z",
       "verified": true
     },
     {
       "origin": "Harvard",
       "destination": "South Station",
-      "resultCount": 1933,
-      "date": "2026-11-23..2026-12-01",
+      "resultCount": 1927,
+      "date": "2026-11-24..2026-12-02",
       "sourceId": "us-mbta-v3",
       "completeness": "full-timetable",
-      "fetchedAt": "2026-11-23T02:07:01.393Z",
+      "fetchedAt": "2026-11-24T05:45:03.204Z",
       "verified": true
     },
     {
       "origin": "Logan International Airport",
       "destination": "Harvard",
-      "resultCount": 1130,
-      "date": "2026-11-23..2026-12-01",
+      "resultCount": 1129,
+      "date": "2026-11-24..2026-12-02",
       "sourceId": "us-mbta-v3",
       "completeness": "full-timetable",
-      "fetchedAt": "2026-11-23T02:07:01.333Z",
+      "fetchedAt": "2026-11-24T05:45:03.100Z",
       "verified": true
     },
     {
       "origin": "Park Street",
       "destination": "Andrew",
       "resultCount": 1933,
-      "date": "2026-11-23..2026-12-01",
+      "date": "2026-11-24..2026-12-02",
       "sourceId": "us-mbta-v3",
       "completeness": "full-timetable",
-      "fetchedAt": "2026-11-23T02:07:01.266Z",
+      "fetchedAt": "2026-11-24T05:45:02.987Z",
       "verified": true
     },
     {
       "origin": "Park Street",
       "destination": "Boston College",
-      "resultCount": 310,
-      "date": "2026-11-23..2026-12-01",
+      "resultCount": 312,
+      "date": "2026-11-24..2026-12-02",
       "sourceId": "us-mbta-journey-planner-web",
       "completeness": "full-timetable",
-      "fetchedAt": "2026-11-23T02:40:16.140Z",
+      "fetchedAt": "2026-11-24T06:10:10.350Z",
       "verified": true
     },
     {
       "origin": "South Station",
       "destination": "Harvard",
       "resultCount": 1933,
-      "date": "2026-11-23..2026-12-01",
+      "date": "2026-11-24..2026-12-02",
       "sourceId": "us-mbta-v3",
       "completeness": "full-timetable",
-      "fetchedAt": "2026-11-23T02:07:01.296Z",
+      "fetchedAt": "2026-11-24T05:45:03.032Z",
       "verified": true
     }
   ]

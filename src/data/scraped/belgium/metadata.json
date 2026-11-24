@@ -4,18 +4,238 @@
   "source": "iRail official NMBS/SNCB connections API",
   "sourceUrl": "https://api.irail.be",
   "sourceTier": "A",
-  "fetchedAt": "2026-11-23T02:13:23.470Z",
-  "builtAt": "2026-11-23T02:42:08.972Z",
-  "recordCount": 540,
+  "fetchedAt": "2026-11-24T05:51:51.218Z",
+  "builtAt": "2026-11-24T06:13:25.821Z",
+  "recordCount": 498,
   "routeCount": 10,
-  "successRate": 1,
-  "failedRoutes": [],
+  "successRate": 0.5111,
+  "failedRoutes": [
+    {
+      "origin": "Brussels-Central",
+      "destination": "Antwerpen-Centraal",
+      "error": "iRail returned HTTP 504."
+    },
+    {
+      "origin": "Brussels-Luxembourg",
+      "destination": "Antwerpen-Centraal",
+      "error": "iRail returned HTTP 504."
+    },
+    {
+      "origin": "Brugge",
+      "destination": "Liège-Guillemins",
+      "error": "iRail returned HTTP 504."
+    },
+    {
+      "origin": "Brussels-South/Brussels-Midi",
+      "destination": "Namur",
+      "error": "iRail returned HTTP 504."
+    },
+    {
+      "origin": "Antwerpen-Centraal",
+      "destination": "Brussels-Luxembourg",
+      "error": "iRail returned HTTP 504."
+    },
+    {
+      "origin": "Brussels Airport-Zaventem",
+      "destination": "Gent-Sint-Pieters",
+      "error": "iRail returned HTTP 504."
+    },
+    {
+      "origin": "Liège-Guillemins",
+      "destination": "Brugge",
+      "error": "iRail returned HTTP 504."
+    },
+    {
+      "origin": "Namur",
+      "destination": "Brussels-South/Brussels-Midi",
+      "error": "iRail returned HTTP 504."
+    },
+    {
+      "origin": "Brussels-Luxembourg",
+      "destination": "Antwerpen-Centraal",
+      "error": "iRail returned HTTP 504."
+    },
+    {
+      "origin": "Brussels-South/Brussels-Midi",
+      "destination": "Namur",
+      "error": "iRail returned HTTP 504."
+    },
+    {
+      "origin": "Antwerpen-Centraal",
+      "destination": "Brussels-Central",
+      "error": "iRail returned HTTP 504."
+    },
+    {
+      "origin": "Antwerpen-Centraal",
+      "destination": "Brussels-Luxembourg",
+      "error": "iRail returned HTTP 504."
+    },
+    {
+      "origin": "Brussels Airport-Zaventem",
+      "destination": "Gent-Sint-Pieters",
+      "error": "iRail returned HTTP 504."
+    },
+    {
+      "origin": "Liège-Guillemins",
+      "destination": "Brugge",
+      "error": "iRail returned HTTP 504."
+    },
+    {
+      "origin": "Namur",
+      "destination": "Brussels-South/Brussels-Midi",
+      "error": "iRail returned HTTP 504."
+    },
+    {
+      "origin": "Brussels-Central",
+      "destination": "Antwerpen-Centraal",
+      "error": "iRail returned HTTP 504."
+    },
+    {
+      "origin": "Brussels-Luxembourg",
+      "destination": "Antwerpen-Centraal",
+      "error": "iRail returned HTTP 504."
+    },
+    {
+      "origin": "Brugge",
+      "destination": "Liège-Guillemins",
+      "error": "iRail returned HTTP 504."
+    },
+    {
+      "origin": "Brussels-South/Brussels-Midi",
+      "destination": "Namur",
+      "error": "iRail returned HTTP 504."
+    },
+    {
+      "origin": "Antwerpen-Centraal",
+      "destination": "Brussels-Central",
+      "error": "iRail returned HTTP 504."
+    },
+    {
+      "origin": "Antwerpen-Centraal",
+      "destination": "Brussels-Luxembourg",
+      "error": "iRail returned HTTP 504."
+    },
+    {
+      "origin": "Brussels Airport-Zaventem",
+      "destination": "Gent-Sint-Pieters",
+      "error": "iRail returned HTTP 504."
+    },
+    {
+      "origin": "Liège-Guillemins",
+      "destination": "Brugge",
+      "error": "iRail returned HTTP 504."
+    },
+    {
+      "origin": "Namur",
+      "destination": "Brussels-South/Brussels-Midi",
+      "error": "iRail returned HTTP 504."
+    },
+    {
+      "origin": "Brussels-Luxembourg",
+      "destination": "Antwerpen-Centraal",
+      "error": "iRail returned HTTP 504."
+    },
+    {
+      "origin": "Brugge",
+      "destination": "Liège-Guillemins",
+      "error": "iRail returned HTTP 504."
+    },
+    {
+      "origin": "Brussels-South/Brussels-Midi",
+      "destination": "Namur",
+      "error": "iRail returned HTTP 504."
+    },
+    {
+      "origin": "Antwerpen-Centraal",
+      "destination": "Brussels-Luxembourg",
+      "error": "iRail returned HTTP 504."
+    },
+    {
+      "origin": "Namur",
+      "destination": "Brussels-South/Brussels-Midi",
+      "error": "iRail returned HTTP 504."
+    },
+    {
+      "origin": "Brussels-Central",
+      "destination": "Antwerpen-Centraal",
+      "error": "iRail returned HTTP 504."
+    },
+    {
+      "origin": "Brussels-Luxembourg",
+      "destination": "Antwerpen-Centraal",
+      "error": "iRail returned HTTP 504."
+    },
+    {
+      "origin": "Gent-Sint-Pieters",
+      "destination": "Brussels Airport-Zaventem",
+      "error": "iRail returned HTTP 504."
+    },
+    {
+      "origin": "Brugge",
+      "destination": "Liège-Guillemins",
+      "error": "iRail returned HTTP 504."
+    },
+    {
+      "origin": "Brussels-South/Brussels-Midi",
+      "destination": "Namur",
+      "error": "iRail returned HTTP 504."
+    },
+    {
+      "origin": "Antwerpen-Centraal",
+      "destination": "Brussels-Luxembourg",
+      "error": "iRail returned HTTP 504."
+    },
+    {
+      "origin": "Brussels Airport-Zaventem",
+      "destination": "Gent-Sint-Pieters",
+      "error": "iRail returned HTTP 504."
+    },
+    {
+      "origin": "Liège-Guillemins",
+      "destination": "Brugge",
+      "error": "iRail returned HTTP 504."
+    },
+    {
+      "origin": "Brussels-Luxembourg",
+      "destination": "Antwerpen-Centraal",
+      "error": "iRail returned HTTP 504."
+    },
+    {
+      "origin": "Gent-Sint-Pieters",
+      "destination": "Brussels Airport-Zaventem",
+      "error": "iRail returned HTTP 504."
+    },
+    {
+      "origin": "Brugge",
+      "destination": "Liège-Guillemins",
+      "error": "iRail returned HTTP 504."
+    },
+    {
+      "origin": "Antwerpen-Centraal",
+      "destination": "Brussels-Central",
+      "error": "iRail returned HTTP 504."
+    },
+    {
+      "origin": "Antwerpen-Centraal",
+      "destination": "Brussels-Luxembourg",
+      "error": "iRail returned HTTP 504."
+    },
+    {
+      "origin": "Liège-Guillemins",
+      "destination": "Brugge",
+      "error": "iRail returned HTTP 504."
+    },
+    {
+      "origin": "Namur",
+      "destination": "Brussels-South/Brussels-Midi",
+      "error": "iRail returned HTTP 504."
+    }
+  ],
   "coverage": {
     "verifiedRoutes": 10,
     "emptyRoutes": 0,
     "unverifiedRoutes": 0,
     "serviceDates": [
-      "2026-11-23",
       "2026-11-24",
       "2026-11-25",
       "2026-11-26",
@@ -23,110 +243,111 @@
       "2026-11-28",
       "2026-11-29",
       "2026-11-30",
-      "2026-12-01"
+      "2026-12-01",
+      "2026-12-02"
     ]
   },
-  "checksum": "afd2f4f869ffe34d66c4a67c32236502906062441ec2ea807dc478676f090b1b",
+  "checksum": "f9f5bf2d8221e9d7c5a1054754b2ae97dfccf9c6d0715d7bb9aa0f79057790c8",
   "artifactVersion": 2,
   "routes": [
     {
       "origin": "Antwerpen-Centraal",
       "destination": "Brussels-Central",
-      "resultCount": 54,
-      "date": "2026-11-23..2026-12-01",
+      "resultCount": 48,
+      "date": "2026-11-24..2026-12-01",
       "sourceId": "be-irail",
       "completeness": "full-timetable",
-      "fetchedAt": "2026-11-23T02:13:21.616Z",
+      "fetchedAt": "2026-11-24T05:51:46.826Z",
       "verified": true
     },
     {
       "origin": "Antwerpen-Centraal",
       "destination": "Brussels-Luxembourg",
-      "resultCount": 54,
-      "date": "2026-11-23..2026-12-01",
+      "resultCount": 48,
+      "date": "2026-11-24..2026-12-01",
       "sourceId": "be-irail",
       "completeness": "full-timetable",
-      "fetchedAt": "2026-11-23T02:13:22.098Z",
+      "fetchedAt": "2026-11-24T05:51:31.411Z",
       "verified": true
     },
     {
       "origin": "Brugge",
       "destination": "Liège-Guillemins",
-      "resultCount": 54,
-      "date": "2026-11-23..2026-12-01",
+      "resultCount": 48,
+      "date": "2026-11-24..2026-12-01",
       "sourceId": "be-irail",
       "completeness": "full-timetable",
-      "fetchedAt": "2026-11-23T02:13:20.215Z",
+      "fetchedAt": "2026-11-24T05:51:37.614Z",
       "verified": true
     },
     {
       "origin": "Brussels Airport-Zaventem",
       "destination": "Gent-Sint-Pieters",
       "resultCount": 54,
-      "date": "2026-11-23..2026-12-01",
+      "date": "2026-11-24..2026-12-02",
       "sourceId": "be-irail",
       "completeness": "full-timetable",
-      "fetchedAt": "2026-11-23T02:13:22.525Z",
+      "fetchedAt": "2026-11-24T05:51:51.218Z",
       "verified": true
     },
     {
       "origin": "Brussels-Central",
       "destination": "Antwerpen-Centraal",
       "resultCount": 54,
-      "date": "2026-11-23..2026-12-01",
+      "date": "2026-11-24..2026-12-02",
       "sourceId": "be-irail",
       "completeness": "full-timetable",
-      "fetchedAt": "2026-11-23T02:13:18.772Z",
+      "fetchedAt": "2026-11-24T05:51:48.380Z",
       "verified": true
     },
     {
       "origin": "Brussels-Luxembourg",
       "destination": "Antwerpen-Centraal",
-      "resultCount": 54,
-      "date": "2026-11-23..2026-12-01",
+      "resultCount": 48,
+      "date": "2026-11-24..2026-12-01",
       "sourceId": "be-irail",
       "completeness": "full-timetable",
-      "fetchedAt": "2026-11-23T02:13:19.258Z",
+      "fetchedAt": "2026-11-24T05:51:28.517Z",
       "verified": true
     },
     {
       "origin": "Brussels-South/Brussels-Midi",
       "destination": "Namur",
       "resultCount": 54,
-      "date": "2026-11-23..2026-12-01",
+      "date": "2026-11-24..2026-12-02",
       "sourceId": "be-irail",
       "completeness": "full-timetable",
-      "fetchedAt": "2026-11-23T02:13:20.786Z",
+      "fetchedAt": "2026-11-24T05:51:50.160Z",
       "verified": true
     },
     {
       "origin": "Gent-Sint-Pieters",
       "destination": "Brussels Airport-Zaventem",
-      "resultCount": 54,
-      "date": "2026-11-23..2026-12-01",
+      "resultCount": 48,
+      "date": "2026-11-24..2026-12-01",
       "sourceId": "be-irail",
       "completeness": "full-timetable",
-      "fetchedAt": "2026-11-23T02:13:19.741Z",
+      "fetchedAt": "2026-11-24T05:51:42.969Z",
       "verified": true
     },
     {
       "origin": "Liège-Guillemins",
       "destination": "Brugge",
-      "resultCount": 54,
-      "date": "2026-11-23..2026-12-01",
+      "resultCount": 48,
+      "date": "2026-11-24..2026-12-01",
       "sourceId": "be-irail",
       "completeness": "full-timetable",
-      "fetchedAt": "2026-11-23T02:13:23.033Z",
+      "fetchedAt": "2026-11-24T05:51:45.092Z",
       "verified": true
     },
     {
       "origin": "Namur",
       "destination": "Brussels-South/Brussels-Midi",
-      "resultCount": 54,
-      "date": "2026-11-23..2026-12-01",
+      "resultCount": 48,
+      "date": "2026-11-24..2026-12-01",
       "sourceId": "be-irail",
       "completeness": "full-timetable",
-      "fetchedAt": "2026-11-23T02:13:23.470Z",
+      "fetchedAt": "2026-11-24T05:51:47.919Z",
       "verified": true
     }
   ]
