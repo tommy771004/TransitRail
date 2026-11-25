@@ -4,12 +4,22 @@
   "source": "TfL Unified API journey planner",
   "sourceUrl": "https://api.tfl.gov.uk",
   "sourceTier": "A",
-  "fetchedAt": "2026-11-24T06:13:25.810Z",
-  "builtAt": "2026-11-24T06:13:25.821Z",
-  "recordCount": 2372,
+  "fetchedAt": "2026-11-25T05:24:28.320Z",
+  "builtAt": "2026-11-25T05:25:43.754Z",
+  "recordCount": 2242,
   "routeCount": 8,
-  "successRate": 0.9861,
+  "successRate": 0.9583,
   "failedRoutes": [
+    {
+      "origin": "Oxford Circus Underground Station",
+      "destination": "Heathrow Terminals 2&3",
+      "error": "Transit data is temporarily unavailable. Please try again later."
+    },
+    {
+      "origin": "Oxford Circus Underground Station",
+      "destination": "King's Cross St. Pancras Underground Station",
+      "error": "Transit data is temporarily unavailable. Please try again later."
+    },
     {
       "origin": "Liverpool Street Station",
       "destination": "Paddington Station",
@@ -21,7 +31,6 @@
     "emptyRoutes": 0,
     "unverifiedRoutes": 0,
     "serviceDates": [
-      "2026-11-24",
       "2026-11-25",
       "2026-11-26",
       "2026-11-27",
@@ -29,90 +38,91 @@
       "2026-11-29",
       "2026-11-30",
       "2026-12-01",
-      "2026-12-02"
+      "2026-12-02",
+      "2026-12-03"
     ]
   },
-  "checksum": "84dd4d233845066efead5fec0db9e70f63c7ff7824589fea653c5cb551b95a6d",
+  "checksum": "329adca6d5a75bc24896d0d93646d2a16a4895c6fe649f7106cfb950ae88f81c",
   "artifactVersion": 2,
   "routes": [
     {
       "origin": "Camden Town",
       "destination": "Leicester Square",
-      "resultCount": 297,
-      "date": "2026-11-24..2026-12-02",
+      "resultCount": 290,
+      "date": "2026-11-25..2026-12-03",
       "sourceId": "uk-tfl-journey-planner",
       "completeness": "full-timetable",
-      "fetchedAt": "2026-11-24T06:13:11.627Z",
+      "fetchedAt": "2026-11-25T05:24:28.320Z",
       "verified": true
     },
     {
       "origin": "Heathrow Terminals 2&3",
       "destination": "Oxford Circus Underground Station",
       "resultCount": 295,
-      "date": "2026-11-24..2026-12-02",
+      "date": "2026-11-25..2026-12-03",
       "sourceId": "uk-tfl-journey-planner",
       "completeness": "full-timetable",
-      "fetchedAt": "2026-11-24T06:11:08.266Z",
+      "fetchedAt": "2026-11-25T05:20:47.066Z",
       "verified": true
     },
     {
       "origin": "King's Cross St. Pancras Underground Station",
       "destination": "Oxford Circus Underground Station",
-      "resultCount": 297,
-      "date": "2026-11-24..2026-12-02",
+      "resultCount": 288,
+      "date": "2026-11-25..2026-12-03",
       "sourceId": "uk-tfl-journey-planner",
       "completeness": "full-timetable",
-      "fetchedAt": "2026-11-24T06:11:29.155Z",
+      "fetchedAt": "2026-11-25T05:21:01.152Z",
       "verified": true
     },
     {
       "origin": "Leicester Square",
       "destination": "Camden Town",
-      "resultCount": 297,
-      "date": "2026-11-24..2026-12-02",
+      "resultCount": 289,
+      "date": "2026-11-25..2026-12-03",
       "sourceId": "uk-tfl-journey-planner",
       "completeness": "full-timetable",
-      "fetchedAt": "2026-11-24T06:11:47.672Z",
+      "fetchedAt": "2026-11-25T05:21:15.658Z",
       "verified": true
     },
     {
       "origin": "Liverpool Street Station",
       "destination": "Paddington Station",
-      "resultCount": 297,
-      "date": "2026-11-24..2026-12-02",
+      "resultCount": 264,
+      "date": "2026-11-25..2026-12-02",
       "sourceId": "uk-tfl-journey-planner",
       "completeness": "full-timetable",
-      "fetchedAt": "2026-11-24T06:13:25.810Z",
+      "fetchedAt": "2026-11-25T05:20:32.838Z",
       "verified": true
     },
     {
       "origin": "Oxford Circus Underground Station",
       "destination": "Heathrow Terminals 2&3",
-      "resultCount": 295,
-      "date": "2026-11-24..2026-12-02",
+      "resultCount": 262,
+      "date": "2026-11-25..2026-12-02",
       "sourceId": "uk-tfl-journey-planner",
       "completeness": "full-timetable",
-      "fetchedAt": "2026-11-24T06:12:26.742Z",
+      "fetchedAt": "2026-11-25T05:19:02.916Z",
       "verified": true
     },
     {
       "origin": "Oxford Circus Underground Station",
       "destination": "King's Cross St. Pancras Underground Station",
-      "resultCount": 297,
-      "date": "2026-11-24..2026-12-02",
+      "resultCount": 257,
+      "date": "2026-11-25..2026-12-02",
       "sourceId": "uk-tfl-journey-planner",
       "completeness": "full-timetable",
-      "fetchedAt": "2026-11-24T06:12:57.634Z",
+      "fetchedAt": "2026-11-25T05:19:33.896Z",
       "verified": true
     },
     {
       "origin": "Paddington Station",
       "destination": "Liverpool Street Station",
       "resultCount": 297,
-      "date": "2026-11-24..2026-12-02",
+      "date": "2026-11-25..2026-12-03",
       "sourceId": "uk-tfl-journey-planner",
       "completeness": "full-timetable",
-      "fetchedAt": "2026-11-24T06:12:12.194Z",
+      "fetchedAt": "2026-11-25T05:21:49.919Z",
       "verified": true
     }
   ]

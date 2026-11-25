@@ -4,18 +4,23 @@
   "source": "MBTA V3 API schedules",
   "sourceUrl": "https://api-v3.mbta.com",
   "sourceTier": "A",
-  "fetchedAt": "2026-11-24T06:10:51.285Z",
-  "builtAt": "2026-11-24T06:13:25.821Z",
-  "recordCount": 11391,
+  "fetchedAt": "2026-11-25T05:07:28.160Z",
+  "builtAt": "2026-11-25T05:25:43.754Z",
+  "recordCount": 11414,
   "routeCount": 8,
-  "successRate": 1,
-  "failedRoutes": [],
+  "successRate": 0.9861,
+  "failedRoutes": [
+    {
+      "origin": "Park Street",
+      "destination": "Boston College",
+      "error": "page.waitForFunction: Timeout 15000ms exceeded."
+    }
+  ],
   "coverage": {
     "verifiedRoutes": 8,
     "emptyRoutes": 0,
     "unverifiedRoutes": 0,
     "serviceDates": [
-      "2026-11-24",
       "2026-11-25",
       "2026-11-26",
       "2026-11-27",
@@ -23,90 +28,91 @@
       "2026-11-29",
       "2026-11-30",
       "2026-12-01",
-      "2026-12-02"
+      "2026-12-02",
+      "2026-12-03"
     ]
   },
-  "checksum": "311622aacfc72a7370dc7234c178f59c9ed5175cac6ad3f0449f489d222b180f",
+  "checksum": "a3fed8015d7599064e6a6decae3eeb8d3c2821d5f77e5777ca9117f315c09615",
   "artifactVersion": 2,
   "routes": [
     {
       "origin": "Andrew",
       "destination": "Park Street",
-      "resultCount": 1927,
-      "date": "2026-11-24..2026-12-02",
+      "resultCount": 1933,
+      "date": "2026-11-25..2026-12-03",
       "sourceId": "us-mbta-v3",
       "completeness": "full-timetable",
-      "fetchedAt": "2026-11-24T05:45:03.153Z",
+      "fetchedAt": "2026-11-25T04:44:01.488Z",
       "verified": true
     },
     {
       "origin": "Boston College",
       "destination": "Park Street",
-      "resultCount": 303,
-      "date": "2026-11-24..2026-12-02",
+      "resultCount": 306,
+      "date": "2026-11-25..2026-12-03",
       "sourceId": "us-mbta-journey-planner-web",
       "completeness": "full-timetable",
-      "fetchedAt": "2026-11-24T06:10:51.285Z",
+      "fetchedAt": "2026-11-25T05:07:28.160Z",
       "verified": true
     },
     {
       "origin": "Harvard",
       "destination": "Logan International Airport",
-      "resultCount": 1927,
-      "date": "2026-11-24..2026-12-02",
+      "resultCount": 1933,
+      "date": "2026-11-25..2026-12-03",
       "sourceId": "us-mbta-v3",
       "completeness": "full-timetable",
-      "fetchedAt": "2026-11-24T05:45:02.474Z",
+      "fetchedAt": "2026-11-25T04:43:05.400Z",
       "verified": true
     },
     {
       "origin": "Harvard",
       "destination": "South Station",
-      "resultCount": 1927,
-      "date": "2026-11-24..2026-12-02",
+      "resultCount": 1933,
+      "date": "2026-11-25..2026-12-03",
       "sourceId": "us-mbta-v3",
       "completeness": "full-timetable",
-      "fetchedAt": "2026-11-24T05:45:03.204Z",
+      "fetchedAt": "2026-11-25T04:44:01.528Z",
       "verified": true
     },
     {
       "origin": "Logan International Airport",
       "destination": "Harvard",
-      "resultCount": 1129,
-      "date": "2026-11-24..2026-12-02",
+      "resultCount": 1130,
+      "date": "2026-11-25..2026-12-03",
       "sourceId": "us-mbta-v3",
       "completeness": "full-timetable",
-      "fetchedAt": "2026-11-24T05:45:03.100Z",
+      "fetchedAt": "2026-11-25T04:44:01.443Z",
       "verified": true
     },
     {
       "origin": "Park Street",
       "destination": "Andrew",
       "resultCount": 1933,
-      "date": "2026-11-24..2026-12-02",
+      "date": "2026-11-25..2026-12-03",
       "sourceId": "us-mbta-v3",
       "completeness": "full-timetable",
-      "fetchedAt": "2026-11-24T05:45:02.987Z",
+      "fetchedAt": "2026-11-25T04:44:01.343Z",
       "verified": true
     },
     {
       "origin": "Park Street",
       "destination": "Boston College",
-      "resultCount": 312,
-      "date": "2026-11-24..2026-12-02",
+      "resultCount": 313,
+      "date": "2026-11-25..2026-12-03",
       "sourceId": "us-mbta-journey-planner-web",
       "completeness": "full-timetable",
-      "fetchedAt": "2026-11-24T06:10:10.350Z",
+      "fetchedAt": "2026-11-25T05:06:51.192Z",
       "verified": true
     },
     {
       "origin": "South Station",
       "destination": "Harvard",
       "resultCount": 1933,
-      "date": "2026-11-24..2026-12-02",
+      "date": "2026-11-25..2026-12-03",
       "sourceId": "us-mbta-v3",
       "completeness": "full-timetable",
-      "fetchedAt": "2026-11-24T05:45:03.032Z",
+      "fetchedAt": "2026-11-25T04:44:01.384Z",
       "verified": true
     }
   ]
