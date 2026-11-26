@@ -4,31 +4,43 @@
   "source": "MTR real-time next train API",
   "sourceUrl": "https://data.gov.hk/en-data/dataset/mtr-data2-nexttrain-data",
   "sourceTier": "A",
-  "fetchedAt": "2026-11-25T04:40:34.223Z",
-  "builtAt": "2026-11-25T05:25:43.754Z",
-  "recordCount": 31,
+  "fetchedAt": "2026-11-26T03:51:01.903Z",
+  "builtAt": "2026-11-26T04:21:25.099Z",
+  "recordCount": 32,
   "routeCount": 8,
-  "successRate": 1,
-  "failedRoutes": [],
+  "successRate": 0.75,
+  "failedRoutes": [
+    {
+      "origin": "Hong Kong",
+      "destination": "Airport",
+      "error": "MTR returned no departures for Hong Kong → Airport on 2026-11-26"
+    },
+    {
+      "origin": "Airport",
+      "destination": "Hong Kong",
+      "error": "MTR returned no departures for Airport → Hong Kong on 2026-11-26"
+    }
+  ],
   "coverage": {
     "verifiedRoutes": 8,
     "emptyRoutes": 0,
     "unverifiedRoutes": 0,
     "serviceDates": [
-      "2026-11-25"
+      "2026-11-25",
+      "2026-11-26"
     ]
   },
-  "checksum": "cd785891496a63a225a9854852526dd73a7cfbcb6e8eac24dc3cea1ce71c3855",
+  "checksum": "3086526832ed0ca119e3786b6360128aea2762082e732fe54fbcfb6cccbd4a44",
   "artifactVersion": 2,
   "routes": [
     {
       "origin": "Admiralty",
       "destination": "Tsim Sha Tsui",
-      "resultCount": 3,
-      "date": "2026-11-25",
+      "resultCount": 4,
+      "date": "2026-11-26",
       "sourceId": "hk-mtr-next-train",
       "completeness": "full-timetable",
-      "fetchedAt": "2026-11-25T04:40:31.169Z",
+      "fetchedAt": "2026-11-26T03:50:59.704Z",
       "verified": true
     },
     {
@@ -45,10 +57,10 @@
       "origin": "Central",
       "destination": "Tsuen Wan",
       "resultCount": 4,
-      "date": "2026-11-25",
+      "date": "2026-11-26",
       "sourceId": "hk-mtr-next-train",
       "completeness": "full-timetable",
-      "fetchedAt": "2026-11-25T04:40:31.670Z",
+      "fetchedAt": "2026-11-26T03:50:59.716Z",
       "verified": true
     },
     {
@@ -65,40 +77,40 @@
       "origin": "Sunny Bay",
       "destination": "Tung Chung",
       "resultCount": 4,
-      "date": "2026-11-25",
+      "date": "2026-11-26",
       "sourceId": "hk-mtr-next-train",
       "completeness": "full-timetable",
-      "fetchedAt": "2026-11-25T04:40:34.223Z",
+      "fetchedAt": "2026-11-26T03:51:01.903Z",
       "verified": true
     },
     {
       "origin": "Tsim Sha Tsui",
       "destination": "Admiralty",
       "resultCount": 4,
-      "date": "2026-11-25",
+      "date": "2026-11-26",
       "sourceId": "hk-mtr-next-train",
       "completeness": "full-timetable",
-      "fetchedAt": "2026-11-25T04:40:33.240Z",
+      "fetchedAt": "2026-11-26T03:51:01.010Z",
       "verified": true
     },
     {
       "origin": "Tsuen Wan",
       "destination": "Central",
       "resultCount": 4,
-      "date": "2026-11-25",
+      "date": "2026-11-26",
       "sourceId": "hk-mtr-next-train",
       "completeness": "full-timetable",
-      "fetchedAt": "2026-11-25T04:40:33.590Z",
+      "fetchedAt": "2026-11-26T03:51:01.312Z",
       "verified": true
     },
     {
       "origin": "Tung Chung",
       "destination": "Sunny Bay",
       "resultCount": 4,
-      "date": "2026-11-25",
+      "date": "2026-11-26",
       "sourceId": "hk-mtr-next-train",
       "completeness": "full-timetable",
-      "fetchedAt": "2026-11-25T04:40:32.877Z",
+      "fetchedAt": "2026-11-26T03:51:00.727Z",
       "verified": true
     }
   ]
