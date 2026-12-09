@@ -1,19 +1,19 @@
 {
   "origin": "Trondheim S",
   "destination": "Bodø stasjon",
-  "date": "2026-11-26..2026-12-04",
-  "scrapedAt": "2026-11-26T04:03:37.873Z",
+  "date": "2026-12-09..2026-12-17",
+  "scrapedAt": "2026-12-09T07:43:58.727Z",
   "source": "Entur Journey Planner v3",
   "results": [
     {
-      "id": "2026-11-26-no-entur-2026-11-26-0-2026-11-26T09:16:00+01:00",
+      "id": "2026-12-09-no-entur-2026-12-09-0-2026-12-09T09:16:00+01:00",
       "country": "norway",
       "operator": "SJ Nord",
-      "service": "R70 + foot + Oslo-Trondheim + Oslo-Bodø + foot + 1 + foot",
+      "service": "R70 + foot + Oslo-Trondheim + Oslo-Bodø + foot + 1 + 4",
       "trainType": "R70",
-      "durationMinutes": 327,
+      "durationMinutes": 339,
       "departureTime": "09:16",
-      "arrivalTime": "14:42",
+      "arrivalTime": "14:55",
       "origin": "Trondheim S",
       "destination": "Bodø stasjon",
       "direct": false,
@@ -50,8 +50,8 @@
           "origin": "Trondheim lufthavn",
           "destination": "Oslo lufthavn",
           "departureTime": "10:40",
-          "arrivalTime": "11:40",
-          "durationMinutes": 60
+          "arrivalTime": "11:30",
+          "durationMinutes": 50
         },
         {
           "lineName": "Oslo-Bodø",
@@ -60,9 +60,9 @@
           "mode": "air",
           "origin": "Oslo lufthavn",
           "destination": "Bodø lufthavn",
-          "departureTime": "12:45",
-          "arrivalTime": "14:08",
-          "durationMinutes": 84
+          "departureTime": "13:00",
+          "arrivalTime": "14:21",
+          "durationMinutes": 81
         },
         {
           "lineName": "foot",
@@ -70,8 +70,8 @@
           "mode": "foot",
           "origin": "Bodø lufthavn",
           "destination": "Bodø lufthavn",
-          "departureTime": "14:23",
-          "arrivalTime": "14:23",
+          "departureTime": "14:36",
+          "arrivalTime": "14:36",
           "durationMinutes": 0
         },
         {
@@ -80,20 +80,21 @@
           "color": "#4B5563",
           "mode": "bus",
           "origin": "Bodø lufthavn",
-          "destination": "Bankgata",
-          "departureTime": "14:30",
-          "arrivalTime": "14:36",
-          "durationMinutes": 6
+          "destination": "Aspåsen",
+          "departureTime": "14:40",
+          "arrivalTime": "14:42",
+          "durationMinutes": 2
         },
         {
-          "lineName": "foot",
+          "lineName": "4",
+          "lineCode": "4",
           "color": "#4B5563",
-          "mode": "foot",
-          "origin": "Bankgata",
+          "mode": "bus",
+          "origin": "Aspåsen",
           "destination": "Bodø stasjon",
-          "departureTime": "14:36",
-          "arrivalTime": "14:42",
-          "durationMinutes": 7
+          "departureTime": "14:49",
+          "arrivalTime": "14:55",
+          "durationMinutes": 6
         }
       ],
       "transferStations": [
@@ -102,12 +103,12 @@
         "Oslo lufthavn",
         "Bodø lufthavn",
         "Bodø lufthavn",
-        "Bankgata"
+        "Aspåsen"
       ],
-      "date": "2026-11-26"
+      "date": "2026-12-09"
     },
     {
-      "id": "2026-11-26-no-entur-2026-11-26-2-2026-11-26T11:56:00+01:00",
+      "id": "2026-12-09-no-entur-2026-12-09-2-2026-12-09T11:56:00+01:00",
       "country": "norway",
       "operator": "AtB",
       "service": "70 + foot + Bodø-Trondheim + foot + 1 + 4",
@@ -151,8 +152,8 @@
           "origin": "Trondheim lufthavn",
           "destination": "Bodø lufthavn",
           "departureTime": "13:30",
-          "arrivalTime": "15:29",
-          "durationMinutes": 120
+          "arrivalTime": "15:28",
+          "durationMinutes": 119
         },
         {
           "lineName": "foot",
@@ -160,8 +161,8 @@
           "mode": "foot",
           "origin": "Bodø lufthavn",
           "destination": "Bodø lufthavn",
-          "departureTime": "15:44",
-          "arrivalTime": "15:44",
+          "departureTime": "15:43",
+          "arrivalTime": "15:43",
           "durationMinutes": 0
         },
         {
@@ -194,10 +195,10 @@
         "Bodø lufthavn",
         "Aspåsen"
       ],
-      "date": "2026-11-26"
+      "date": "2026-12-09"
     },
     {
-      "id": "2026-11-26-no-entur-2026-11-26-1-2026-11-26T12:02:05+01:00",
+      "id": "2026-12-09-no-entur-2026-12-09-1-2026-12-09T12:02:05+01:00",
       "country": "norway",
       "operator": "Entur",
       "service": "foot + FB73 + foot + Bodø-Trondheim + foot + 1 + 4",
@@ -250,8 +251,8 @@
           "origin": "Trondheim lufthavn",
           "destination": "Bodø lufthavn",
           "departureTime": "13:30",
-          "arrivalTime": "15:29",
-          "durationMinutes": 120
+          "arrivalTime": "15:28",
+          "durationMinutes": 119
         },
         {
           "lineName": "foot",
@@ -259,8 +260,8 @@
           "mode": "foot",
           "origin": "Bodø lufthavn",
           "destination": "Bodø lufthavn",
-          "departureTime": "15:44",
-          "arrivalTime": "15:44",
+          "departureTime": "15:43",
+          "arrivalTime": "15:43",
           "durationMinutes": 0
         },
         {
@@ -294,10 +295,112 @@
         "Bodø lufthavn",
         "Aspåsen"
       ],
-      "date": "2026-11-26"
+      "date": "2026-12-09"
     },
     {
-      "id": "2026-11-27-no-entur-2026-11-27-1-2026-11-27T11:56:00+01:00",
+      "id": "2026-12-10-no-entur-2026-12-10-0-2026-12-10T09:16:00+01:00",
+      "country": "norway",
+      "operator": "SJ Nord",
+      "service": "R70 + foot + Oslo-Trondheim + Oslo-Bodø + foot + 1 + 4",
+      "trainType": "R70",
+      "durationMinutes": 339,
+      "departureTime": "09:16",
+      "arrivalTime": "14:55",
+      "origin": "Trondheim S",
+      "destination": "Bodø stasjon",
+      "direct": false,
+      "stops": [],
+      "realtime": false,
+      "lineColor": "#8B1D3D",
+      "legs": [
+        {
+          "lineName": "R70",
+          "lineCode": "R70",
+          "color": "#8B1D3D",
+          "mode": "rail",
+          "origin": "Trondheim S",
+          "destination": "Trondheim lufthavn stasjon",
+          "departureTime": "09:16",
+          "arrivalTime": "09:52",
+          "durationMinutes": 36
+        },
+        {
+          "lineName": "foot",
+          "color": "#4B5563",
+          "mode": "foot",
+          "origin": "Trondheim lufthavn stasjon",
+          "destination": "Trondheim lufthavn",
+          "departureTime": "09:52",
+          "arrivalTime": "09:55",
+          "durationMinutes": 4
+        },
+        {
+          "lineName": "Oslo-Trondheim",
+          "lineCode": null,
+          "color": "#4B5563",
+          "mode": "air",
+          "origin": "Trondheim lufthavn",
+          "destination": "Oslo lufthavn",
+          "departureTime": "10:40",
+          "arrivalTime": "11:40",
+          "durationMinutes": 60
+        },
+        {
+          "lineName": "Oslo-Bodø",
+          "lineCode": null,
+          "color": "#4B5563",
+          "mode": "air",
+          "origin": "Oslo lufthavn",
+          "destination": "Bodø lufthavn",
+          "departureTime": "12:45",
+          "arrivalTime": "14:20",
+          "durationMinutes": 95
+        },
+        {
+          "lineName": "foot",
+          "color": "#4B5563",
+          "mode": "foot",
+          "origin": "Bodø lufthavn",
+          "destination": "Bodø lufthavn",
+          "departureTime": "14:35",
+          "arrivalTime": "14:35",
+          "durationMinutes": 0
+        },
+        {
+          "lineName": "1",
+          "lineCode": "1",
+          "color": "#4B5563",
+          "mode": "bus",
+          "origin": "Bodø lufthavn",
+          "destination": "Aspåsen",
+          "departureTime": "14:40",
+          "arrivalTime": "14:42",
+          "durationMinutes": 2
+        },
+        {
+          "lineName": "4",
+          "lineCode": "4",
+          "color": "#4B5563",
+          "mode": "bus",
+          "origin": "Aspåsen",
+          "destination": "Bodø stasjon",
+          "departureTime": "14:49",
+          "arrivalTime": "14:55",
+          "durationMinutes": 6
+        }
+      ],
+      "transferStations": [
+        "Trondheim lufthavn stasjon",
+        "Trondheim lufthavn",
+        "Oslo lufthavn",
+        "Bodø lufthavn",
+        "Bodø lufthavn",
+        "Aspåsen"
+      ],
+      "date": "2026-12-10"
+    },
+    {
+      "id": "2026-12-10-no-entur-2026-12-10-2-2026-12-10T11:56:00+01:00",
       "country": "norway",
       "operator": "AtB",
       "service": "70 + foot + Bodø-Trondheim + foot + 2 + 4",
@@ -360,7 +463,7 @@
           "color": "#4B5563",
           "mode": "bus",
           "origin": "Bodø lufthavn",
-          "destination": "Aspåsen",
+          "destination": "Kvartal 99",
           "departureTime": "15:45",
           "arrivalTime": "15:47",
           "durationMinutes": 2
@@ -370,11 +473,11 @@
           "lineCode": "4",
           "color": "#4B5563",
           "mode": "bus",
-          "origin": "Aspåsen",
+          "origin": "Kvartal 99",
           "destination": "Bodø stasjon",
-          "departureTime": "15:49",
+          "departureTime": "15:50",
           "arrivalTime": "15:55",
-          "durationMinutes": 6
+          "durationMinutes": 5
         }
       ],
       "transferStations": [
@@ -382,12 +485,12 @@
         "Trondheim lufthavn",
         "Bodø lufthavn",
         "Bodø lufthavn",
-        "Aspåsen"
+        "Kvartal 99"
       ],
-      "date": "2026-11-27"
+      "date": "2026-12-10"
     },
     {
-      "id": "2026-11-27-no-entur-2026-11-27-0-2026-11-27T12:02:05+01:00",
+      "id": "2026-12-10-no-entur-2026-12-10-1-2026-12-10T12:02:05+01:00",
       "country": "norway",
       "operator": "Entur",
       "service": "foot + FB73 + foot + Bodø-Trondheim + foot + 2 + 4",
@@ -459,7 +562,7 @@
           "color": "#4B5563",
           "mode": "bus",
           "origin": "Bodø lufthavn",
-          "destination": "Aspåsen",
+          "destination": "Kvartal 99",
           "departureTime": "15:45",
           "arrivalTime": "15:47",
           "durationMinutes": 2
@@ -469,11 +572,11 @@
           "lineCode": "4",
           "color": "#4B5563",
           "mode": "bus",
-          "origin": "Aspåsen",
+          "origin": "Kvartal 99",
           "destination": "Bodø stasjon",
-          "departureTime": "15:49",
+          "departureTime": "15:50",
           "arrivalTime": "15:55",
-          "durationMinutes": 6
+          "durationMinutes": 5
         }
       ],
       "transferStations": [
@@ -482,12 +585,304 @@
         "Trondheim lufthavn",
         "Bodø lufthavn",
         "Bodø lufthavn",
-        "Aspåsen"
+        "Kvartal 99"
       ],
-      "date": "2026-11-27"
+      "date": "2026-12-10"
     },
     {
-      "id": "2026-11-28-no-entur-2026-11-28-0-2026-11-28T09:16:00+01:00",
+      "id": "2026-12-11-no-entur-2026-12-11-0-2026-12-11T09:16:00+01:00",
+      "country": "norway",
+      "operator": "SJ Nord",
+      "service": "R70 + foot + Oslo-Trondheim + Oslo-Bodø + foot + 1 + 4",
+      "trainType": "R70",
+      "durationMinutes": 339,
+      "departureTime": "09:16",
+      "arrivalTime": "14:55",
+      "origin": "Trondheim S",
+      "destination": "Bodø stasjon",
+      "direct": false,
+      "stops": [],
+      "realtime": false,
+      "lineColor": "#8B1D3D",
+      "legs": [
+        {
+          "lineName": "R70",
+          "lineCode": "R70",
+          "color": "#8B1D3D",
+          "mode": "rail",
+          "origin": "Trondheim S",
+          "destination": "Trondheim lufthavn stasjon",
+          "departureTime": "09:16",
+          "arrivalTime": "09:52",
+          "durationMinutes": 36
+        },
+        {
+          "lineName": "foot",
+          "color": "#4B5563",
+          "mode": "foot",
+          "origin": "Trondheim lufthavn stasjon",
+          "destination": "Trondheim lufthavn",
+          "departureTime": "09:52",
+          "arrivalTime": "09:55",
+          "durationMinutes": 4
+        },
+        {
+          "lineName": "Oslo-Trondheim",
+          "lineCode": null,
+          "color": "#4B5563",
+          "mode": "air",
+          "origin": "Trondheim lufthavn",
+          "destination": "Oslo lufthavn",
+          "departureTime": "10:40",
+          "arrivalTime": "11:40",
+          "durationMinutes": 60
+        },
+        {
+          "lineName": "Oslo-Bodø",
+          "lineCode": null,
+          "color": "#4B5563",
+          "mode": "air",
+          "origin": "Oslo lufthavn",
+          "destination": "Bodø lufthavn",
+          "departureTime": "12:45",
+          "arrivalTime": "14:20",
+          "durationMinutes": 95
+        },
+        {
+          "lineName": "foot",
+          "color": "#4B5563",
+          "mode": "foot",
+          "origin": "Bodø lufthavn",
+          "destination": "Bodø lufthavn",
+          "departureTime": "14:35",
+          "arrivalTime": "14:35",
+          "durationMinutes": 0
+        },
+        {
+          "lineName": "1",
+          "lineCode": "1",
+          "color": "#4B5563",
+          "mode": "bus",
+          "origin": "Bodø lufthavn",
+          "destination": "Aspåsen",
+          "departureTime": "14:40",
+          "arrivalTime": "14:42",
+          "durationMinutes": 2
+        },
+        {
+          "lineName": "4",
+          "lineCode": "4",
+          "color": "#4B5563",
+          "mode": "bus",
+          "origin": "Aspåsen",
+          "destination": "Bodø stasjon",
+          "departureTime": "14:49",
+          "arrivalTime": "14:55",
+          "durationMinutes": 6
+        }
+      ],
+      "transferStations": [
+        "Trondheim lufthavn stasjon",
+        "Trondheim lufthavn",
+        "Oslo lufthavn",
+        "Bodø lufthavn",
+        "Bodø lufthavn",
+        "Aspåsen"
+      ],
+      "date": "2026-12-11"
+    },
+    {
+      "id": "2026-12-11-no-entur-2026-12-11-2-2026-12-11T11:56:00+01:00",
+      "country": "norway",
+      "operator": "AtB",
+      "service": "70 + foot + Bodø-Trondheim + foot + 2 + 4",
+      "trainType": "70",
+      "durationMinutes": 239,
+      "departureTime": "11:56",
+      "arrivalTime": "15:55",
+      "origin": "Trondheim S",
+      "destination": "Bodø stasjon",
+      "direct": false,
+      "stops": [],
+      "realtime": false,
+      "lineColor": "#4B5563",
+      "legs": [
+        {
+          "lineName": "70",
+          "lineCode": "70",
+          "color": "#4B5563",
+          "mode": "bus",
+          "origin": "Trondheim S",
+          "destination": "Trondheim lufthavn",
+          "departureTime": "11:56",
+          "arrivalTime": "12:46",
+          "durationMinutes": 50
+        },
+        {
+          "lineName": "foot",
+          "color": "#4B5563",
+          "mode": "foot",
+          "origin": "Trondheim lufthavn",
+          "destination": "Trondheim lufthavn",
+          "departureTime": "12:46",
+          "arrivalTime": "12:50",
+          "durationMinutes": 5
+        },
+        {
+          "lineName": "Bodø-Trondheim",
+          "lineCode": null,
+          "color": "#4B5563",
+          "mode": "air",
+          "origin": "Trondheim lufthavn",
+          "destination": "Bodø lufthavn",
+          "departureTime": "13:30",
+          "arrivalTime": "15:25",
+          "durationMinutes": 115
+        },
+        {
+          "lineName": "foot",
+          "color": "#4B5563",
+          "mode": "foot",
+          "origin": "Bodø lufthavn",
+          "destination": "Bodø lufthavn",
+          "departureTime": "15:40",
+          "arrivalTime": "15:40",
+          "durationMinutes": 0
+        },
+        {
+          "lineName": "2",
+          "lineCode": "2",
+          "color": "#4B5563",
+          "mode": "bus",
+          "origin": "Bodø lufthavn",
+          "destination": "Kvartal 99",
+          "departureTime": "15:45",
+          "arrivalTime": "15:47",
+          "durationMinutes": 2
+        },
+        {
+          "lineName": "4",
+          "lineCode": "4",
+          "color": "#4B5563",
+          "mode": "bus",
+          "origin": "Kvartal 99",
+          "destination": "Bodø stasjon",
+          "departureTime": "15:50",
+          "arrivalTime": "15:55",
+          "durationMinutes": 5
+        }
+      ],
+      "transferStations": [
+        "Trondheim lufthavn",
+        "Trondheim lufthavn",
+        "Bodø lufthavn",
+        "Bodø lufthavn",
+        "Kvartal 99"
+      ],
+      "date": "2026-12-11"
+    },
+    {
+      "id": "2026-12-11-no-entur-2026-12-11-1-2026-12-11T12:02:05+01:00",
+      "country": "norway",
+      "operator": "Entur",
+      "service": "foot + FB73 + foot + Bodø-Trondheim + foot + 2 + 4",
+      "durationMinutes": 233,
+      "departureTime": "12:02",
+      "arrivalTime": "15:55",
+      "origin": "Trondheim S",
+      "destination": "Bodø stasjon",
+      "direct": false,
+      "stops": [],
+      "realtime": false,
+      "lineColor": "#4B5563",
+      "legs": [
+        {
+          "lineName": "foot",
+          "color": "#4B5563",
+          "mode": "foot",
+          "origin": "Trondheim S",
+          "destination": "Søndre gate Regionbuss",
+          "departureTime": "12:02",
+          "arrivalTime": "12:06",
+          "durationMinutes": 4
+        },
+        {
+          "lineName": "FB73",
+          "lineCode": "FB73",
+          "color": "#4B5563",
+          "mode": "bus",
+          "origin": "Søndre gate Regionbuss",
+          "destination": "Trondheim lufthavn",
+          "departureTime": "12:06",
+          "arrivalTime": "12:50",
+          "durationMinutes": 44
+        },
+        {
+          "lineName": "foot",
+          "color": "#4B5563",
+          "mode": "foot",
+          "origin": "Trondheim lufthavn",
+          "destination": "Trondheim lufthavn",
+          "departureTime": "12:50",
+          "arrivalTime": "12:51",
+          "durationMinutes": 2
+        },
+        {
+          "lineName": "Bodø-Trondheim",
+          "lineCode": null,
+          "color": "#4B5563",
+          "mode": "air",
+          "origin": "Trondheim lufthavn",
+          "destination": "Bodø lufthavn",
+          "departureTime": "13:30",
+          "arrivalTime": "15:25",
+          "durationMinutes": 115
+        },
+        {
+          "lineName": "foot",
+          "color": "#4B5563",
+          "mode": "foot",
+          "origin": "Bodø lufthavn",
+          "destination": "Bodø lufthavn",
+          "departureTime": "15:40",
+          "arrivalTime": "15:40",
+          "durationMinutes": 0
+        },
+        {
+          "lineName": "2",
+          "lineCode": "2",
+          "color": "#4B5563",
+          "mode": "bus",
+          "origin": "Bodø lufthavn",
+          "destination": "Kvartal 99",
+          "departureTime": "15:45",
+          "arrivalTime": "15:47",
+          "durationMinutes": 2
+        },
+        {
+          "lineName": "4",
+          "lineCode": "4",
+          "color": "#4B5563",
+          "mode": "bus",
+          "origin": "Kvartal 99",
+          "destination": "Bodø stasjon",
+          "departureTime": "15:50",
+          "arrivalTime": "15:55",
+          "durationMinutes": 5
+        }
+      ],
+      "transferStations": [
+        "Søndre gate Regionbuss",
+        "Trondheim lufthavn",
+        "Trondheim lufthavn",
+        "Bodø lufthavn",
+        "Bodø lufthavn",
+        "Kvartal 99"
+      ],
+      "date": "2026-12-11"
+    },
+    {
+      "id": "2026-12-12-no-entur-2026-12-12-0-2026-12-12T09:16:00+01:00",
       "country": "norway",
       "operator": "SJ Nord",
       "service": "R70 + foot + Bergen-Bodø + foot + 2 + 4",
@@ -550,7 +945,7 @@
           "color": "#4B5563",
           "mode": "bus",
           "origin": "Bodø lufthavn",
-          "destination": "Aspåsen",
+          "destination": "Kvartal 99",
           "departureTime": "12:45",
           "arrivalTime": "12:47",
           "durationMinutes": 2
@@ -560,11 +955,11 @@
           "lineCode": "4",
           "color": "#4B5563",
           "mode": "bus",
-          "origin": "Aspåsen",
+          "origin": "Kvartal 99",
           "destination": "Bodø stasjon",
-          "departureTime": "12:49",
+          "departureTime": "12:50",
           "arrivalTime": "12:55",
-          "durationMinutes": 6
+          "durationMinutes": 5
         }
       ],
       "transferStations": [
@@ -572,12 +967,12 @@
         "Trondheim lufthavn",
         "Bodø lufthavn",
         "Bodø lufthavn",
-        "Aspåsen"
+        "Kvartal 99"
       ],
-      "date": "2026-11-28"
+      "date": "2026-12-12"
     },
     {
-      "id": "2026-11-28-no-entur-2026-11-28-1-2026-11-28T09:16:00+01:00",
+      "id": "2026-12-12-no-entur-2026-12-12-1-2026-12-12T09:16:00+01:00",
       "country": "norway",
       "operator": "SJ Nord",
       "service": "R70 + foot + Bergen-Bodø + foot",
@@ -640,10 +1035,10 @@
         "Trondheim lufthavn",
         "Bodø lufthavn"
       ],
-      "date": "2026-11-28"
+      "date": "2026-12-12"
     },
     {
-      "id": "2026-11-28-no-entur-2026-11-28-2-2026-11-28T09:17:05+01:00",
+      "id": "2026-12-12-no-entur-2026-12-12-2-2026-12-12T09:17:05+01:00",
       "country": "norway",
       "operator": "Entur",
       "service": "foot + FB73 + foot + Bergen-Bodø + foot",
@@ -716,10 +1111,10 @@
         "Trondheim lufthavn",
         "Bodø lufthavn"
       ],
-      "date": "2026-11-28"
+      "date": "2026-12-12"
     },
     {
-      "id": "2026-11-28-no-entur-2026-11-28-3-2026-11-28T11:17:00+01:00",
+      "id": "2026-12-12-no-entur-2026-12-12-3-2026-12-12T11:17:00+01:00",
       "country": "norway",
       "operator": "SJ Nord",
       "service": "R70 + foot + Bodø-Trondheim + foot + 1 + foot",
@@ -805,10 +1200,10 @@
         "Bodø lufthavn",
         "Bankgata"
       ],
-      "date": "2026-11-28"
+      "date": "2026-12-12"
     },
     {
-      "id": "2026-11-28-no-entur-2026-11-28-4-2026-11-28T11:17:00+01:00",
+      "id": "2026-12-12-no-entur-2026-12-12-4-2026-12-12T11:17:00+01:00",
       "country": "norway",
       "operator": "SJ Nord",
       "service": "R70 + foot + Bodø-Trondheim + foot",
@@ -871,10 +1266,10 @@
         "Trondheim lufthavn",
         "Bodø lufthavn"
       ],
-      "date": "2026-11-28"
+      "date": "2026-12-12"
     },
     {
-      "id": "2026-11-28-no-entur-2026-11-28-5-2026-11-28T11:17:05+01:00",
+      "id": "2026-12-12-no-entur-2026-12-12-5-2026-12-12T11:17:05+01:00",
       "country": "norway",
       "operator": "Entur",
       "service": "foot + FB73 + foot + Bodø-Trondheim + foot",
@@ -947,10 +1342,10 @@
         "Trondheim lufthavn",
         "Bodø lufthavn"
       ],
-      "date": "2026-11-28"
+      "date": "2026-12-12"
     },
     {
-      "id": "2026-11-29-no-entur-2026-11-29-2-2026-11-29T09:54:00+01:00",
+      "id": "2026-12-13-no-entur-2026-12-13-2-2026-12-13T09:54:00+01:00",
       "country": "norway",
       "operator": "AtB",
       "service": "70 + foot + Bodø-Trondheim + foot + 2 + foot",
@@ -1036,10 +1431,10 @@
         "Bodø lufthavn",
         "Bankgata"
       ],
-      "date": "2026-11-29"
+      "date": "2026-12-13"
     },
     {
-      "id": "2026-11-29-no-entur-2026-11-29-0-2026-11-29T10:32:05+01:00",
+      "id": "2026-12-13-no-entur-2026-12-13-0-2026-12-13T10:32:05+01:00",
       "country": "norway",
       "operator": "Entur",
       "service": "foot + FB73 + foot + Bodø-Trondheim + foot",
@@ -1112,10 +1507,10 @@
         "Trondheim lufthavn",
         "Bodø lufthavn"
       ],
-      "date": "2026-11-29"
+      "date": "2026-12-13"
     },
     {
-      "id": "2026-11-29-no-entur-2026-11-29-1-2026-11-29T10:32:05+01:00",
+      "id": "2026-12-13-no-entur-2026-12-13-1-2026-12-13T10:32:05+01:00",
       "country": "norway",
       "operator": "Entur",
       "service": "foot + FB73 + foot + Bodø-Trondheim + foot + 2 + foot",
@@ -1211,10 +1606,10 @@
         "Bodø lufthavn",
         "Bankgata"
       ],
-      "date": "2026-11-29"
+      "date": "2026-12-13"
     },
     {
-      "id": "2026-11-30-no-entur-2026-11-30-1-2026-11-30T11:56:00+01:00",
+      "id": "2026-12-14-no-entur-2026-12-14-1-2026-12-14T11:56:00+01:00",
       "country": "norway",
       "operator": "AtB",
       "service": "70 + foot + Bodø-Trondheim + foot + 2 + 4",
@@ -1277,7 +1672,7 @@
           "color": "#4B5563",
           "mode": "bus",
           "origin": "Bodø lufthavn",
-          "destination": "Aspåsen",
+          "destination": "Kvartal 99",
           "departureTime": "15:45",
           "arrivalTime": "15:47",
           "durationMinutes": 2
@@ -1287,11 +1682,11 @@
           "lineCode": "4",
           "color": "#4B5563",
           "mode": "bus",
-          "origin": "Aspåsen",
+          "origin": "Kvartal 99",
           "destination": "Bodø stasjon",
-          "departureTime": "15:49",
+          "departureTime": "15:50",
           "arrivalTime": "15:55",
-          "durationMinutes": 6
+          "durationMinutes": 5
         }
       ],
       "transferStations": [
@@ -1299,12 +1694,12 @@
         "Trondheim lufthavn",
         "Bodø lufthavn",
         "Bodø lufthavn",
-        "Aspåsen"
+        "Kvartal 99"
       ],
-      "date": "2026-11-30"
+      "date": "2026-12-14"
     },
     {
-      "id": "2026-11-30-no-entur-2026-11-30-0-2026-11-30T12:02:05+01:00",
+      "id": "2026-12-14-no-entur-2026-12-14-0-2026-12-14T12:02:05+01:00",
       "country": "norway",
       "operator": "Entur",
       "service": "foot + FB73 + foot + Bodø-Trondheim + foot + 2 + 4",
@@ -1376,7 +1771,7 @@
           "color": "#4B5563",
           "mode": "bus",
           "origin": "Bodø lufthavn",
-          "destination": "Aspåsen",
+          "destination": "Kvartal 99",
           "departureTime": "15:45",
           "arrivalTime": "15:47",
           "durationMinutes": 2
@@ -1386,11 +1781,11 @@
           "lineCode": "4",
           "color": "#4B5563",
           "mode": "bus",
-          "origin": "Aspåsen",
+          "origin": "Kvartal 99",
           "destination": "Bodø stasjon",
-          "departureTime": "15:49",
+          "departureTime": "15:50",
           "arrivalTime": "15:55",
-          "durationMinutes": 6
+          "durationMinutes": 5
         }
       ],
       "transferStations": [
@@ -1399,12 +1794,12 @@
         "Trondheim lufthavn",
         "Bodø lufthavn",
         "Bodø lufthavn",
-        "Aspåsen"
+        "Kvartal 99"
       ],
-      "date": "2026-11-30"
+      "date": "2026-12-14"
     },
     {
-      "id": "2026-12-01-no-entur-2026-12-01-0-2026-12-01T09:16:00+01:00",
+      "id": "2026-12-15-no-entur-2026-12-15-0-2026-12-15T09:16:00+01:00",
       "country": "norway",
       "operator": "SJ Nord",
       "service": "R70 + foot + Oslo-Trondheim + Oslo-Bodø + foot + 1 + 4",
@@ -1503,10 +1898,10 @@
         "Bodø lufthavn",
         "Aspåsen"
       ],
-      "date": "2026-12-01"
+      "date": "2026-12-15"
     },
     {
-      "id": "2026-12-01-no-entur-2026-12-01-2-2026-12-01T11:56:00+01:00",
+      "id": "2026-12-15-no-entur-2026-12-15-2-2026-12-15T11:56:00+01:00",
       "country": "norway",
       "operator": "AtB",
       "service": "70 + foot + Bodø-Trondheim + foot + 2 + 4",
@@ -1569,7 +1964,7 @@
           "color": "#4B5563",
           "mode": "bus",
           "origin": "Bodø lufthavn",
-          "destination": "Aspåsen",
+          "destination": "Kvartal 99",
           "departureTime": "15:45",
           "arrivalTime": "15:47",
           "durationMinutes": 2
@@ -1579,11 +1974,11 @@
           "lineCode": "4",
           "color": "#4B5563",
           "mode": "bus",
-          "origin": "Aspåsen",
+          "origin": "Kvartal 99",
           "destination": "Bodø stasjon",
-          "departureTime": "15:49",
+          "departureTime": "15:50",
           "arrivalTime": "15:55",
-          "durationMinutes": 6
+          "durationMinutes": 5
         }
       ],
       "transferStations": [
@@ -1591,12 +1986,12 @@
         "Trondheim lufthavn",
         "Bodø lufthavn",
         "Bodø lufthavn",
-        "Aspåsen"
+        "Kvartal 99"
       ],
-      "date": "2026-12-01"
+      "date": "2026-12-15"
     },
     {
-      "id": "2026-12-01-no-entur-2026-12-01-1-2026-12-01T12:02:05+01:00",
+      "id": "2026-12-15-no-entur-2026-12-15-1-2026-12-15T12:02:05+01:00",
       "country": "norway",
       "operator": "Entur",
       "service": "foot + FB73 + foot + Bodø-Trondheim + foot + 2 + 4",
@@ -1668,7 +2063,7 @@
           "color": "#4B5563",
           "mode": "bus",
           "origin": "Bodø lufthavn",
-          "destination": "Aspåsen",
+          "destination": "Kvartal 99",
           "departureTime": "15:45",
           "arrivalTime": "15:47",
           "durationMinutes": 2
@@ -1678,11 +2073,11 @@
           "lineCode": "4",
           "color": "#4B5563",
           "mode": "bus",
-          "origin": "Aspåsen",
+          "origin": "Kvartal 99",
           "destination": "Bodø stasjon",
-          "departureTime": "15:49",
+          "departureTime": "15:50",
           "arrivalTime": "15:55",
-          "durationMinutes": 6
+          "durationMinutes": 5
         }
       ],
       "transferStations": [
@@ -1691,12 +2086,12 @@
         "Trondheim lufthavn",
         "Bodø lufthavn",
         "Bodø lufthavn",
-        "Aspåsen"
+        "Kvartal 99"
       ],
-      "date": "2026-12-01"
+      "date": "2026-12-15"
     },
     {
-      "id": "2026-12-01-no-entur-2026-12-01-3-2026-12-01T12:02:05+01:00",
+      "id": "2026-12-15-no-entur-2026-12-15-3-2026-12-15T12:02:05+01:00",
       "country": "norway",
       "operator": "Entur",
       "service": "foot + FB73 + foot + Bodø-Trondheim + foot",
@@ -1769,10 +2164,10 @@
         "Trondheim lufthavn",
         "Bodø lufthavn"
       ],
-      "date": "2026-12-01"
+      "date": "2026-12-15"
     },
     {
-      "id": "2026-12-02-no-entur-2026-12-02-1-2026-12-02T11:56:00+01:00",
+      "id": "2026-12-16-no-entur-2026-12-16-1-2026-12-16T11:56:00+01:00",
       "country": "norway",
       "operator": "AtB",
       "service": "70 + foot + Bodø-Trondheim + foot + 2 + 4",
@@ -1835,7 +2230,7 @@
           "color": "#4B5563",
           "mode": "bus",
           "origin": "Bodø lufthavn",
-          "destination": "Aspåsen",
+          "destination": "Kvartal 99",
           "departureTime": "15:45",
           "arrivalTime": "15:47",
           "durationMinutes": 2
@@ -1845,11 +2240,11 @@
           "lineCode": "4",
           "color": "#4B5563",
           "mode": "bus",
-          "origin": "Aspåsen",
+          "origin": "Kvartal 99",
           "destination": "Bodø stasjon",
-          "departureTime": "15:49",
+          "departureTime": "15:50",
           "arrivalTime": "15:55",
-          "durationMinutes": 6
+          "durationMinutes": 5
         }
       ],
       "transferStations": [
@@ -1857,12 +2252,12 @@
         "Trondheim lufthavn",
         "Bodø lufthavn",
         "Bodø lufthavn",
-        "Aspåsen"
+        "Kvartal 99"
       ],
-      "date": "2026-12-02"
+      "date": "2026-12-16"
     },
     {
-      "id": "2026-12-02-no-entur-2026-12-02-0-2026-12-02T12:02:05+01:00",
+      "id": "2026-12-16-no-entur-2026-12-16-0-2026-12-16T12:02:05+01:00",
       "country": "norway",
       "operator": "Entur",
       "service": "foot + FB73 + foot + Bodø-Trondheim + foot + 2 + 4",
@@ -1934,7 +2329,7 @@
           "color": "#4B5563",
           "mode": "bus",
           "origin": "Bodø lufthavn",
-          "destination": "Aspåsen",
+          "destination": "Kvartal 99",
           "departureTime": "15:45",
           "arrivalTime": "15:47",
           "durationMinutes": 2
@@ -1944,11 +2339,11 @@
           "lineCode": "4",
           "color": "#4B5563",
           "mode": "bus",
-          "origin": "Aspåsen",
+          "origin": "Kvartal 99",
           "destination": "Bodø stasjon",
-          "departureTime": "15:49",
+          "departureTime": "15:50",
           "arrivalTime": "15:55",
-          "durationMinutes": 6
+          "durationMinutes": 5
         }
       ],
       "transferStations": [
@@ -1957,12 +2352,12 @@
         "Trondheim lufthavn",
         "Bodø lufthavn",
         "Bodø lufthavn",
-        "Aspåsen"
+        "Kvartal 99"
       ],
-      "date": "2026-12-02"
+      "date": "2026-12-16"
     },
     {
-      "id": "2026-12-03-no-entur-2026-12-03-0-2026-12-03T09:16:00+01:00",
+      "id": "2026-12-17-no-entur-2026-12-17-0-2026-12-17T09:16:00+01:00",
       "country": "norway",
       "operator": "SJ Nord",
       "service": "R70 + foot + Oslo-Trondheim + Oslo-Bodø + foot + 1 + 4",
@@ -2061,10 +2456,10 @@
         "Bodø lufthavn",
         "Aspåsen"
       ],
-      "date": "2026-12-03"
+      "date": "2026-12-17"
     },
     {
-      "id": "2026-12-03-no-entur-2026-12-03-2-2026-12-03T11:56:00+01:00",
+      "id": "2026-12-17-no-entur-2026-12-17-2-2026-12-17T11:56:00+01:00",
       "country": "norway",
       "operator": "AtB",
       "service": "70 + foot + Bodø-Trondheim + foot + 2 + 4",
@@ -2127,7 +2522,7 @@
           "color": "#4B5563",
           "mode": "bus",
           "origin": "Bodø lufthavn",
-          "destination": "Aspåsen",
+          "destination": "Kvartal 99",
           "departureTime": "15:45",
           "arrivalTime": "15:47",
           "durationMinutes": 2
@@ -2137,11 +2532,11 @@
           "lineCode": "4",
           "color": "#4B5563",
           "mode": "bus",
-          "origin": "Aspåsen",
+          "origin": "Kvartal 99",
           "destination": "Bodø stasjon",
-          "departureTime": "15:49",
+          "departureTime": "15:50",
           "arrivalTime": "15:55",
-          "durationMinutes": 6
+          "durationMinutes": 5
         }
       ],
       "transferStations": [
@@ -2149,12 +2544,12 @@
         "Trondheim lufthavn",
         "Bodø lufthavn",
         "Bodø lufthavn",
-        "Aspåsen"
+        "Kvartal 99"
       ],
-      "date": "2026-12-03"
+      "date": "2026-12-17"
     },
     {
-      "id": "2026-12-03-no-entur-2026-12-03-1-2026-12-03T12:02:05+01:00",
+      "id": "2026-12-17-no-entur-2026-12-17-1-2026-12-17T12:02:05+01:00",
       "country": "norway",
       "operator": "Entur",
       "service": "foot + FB73 + foot + Bodø-Trondheim + foot + 2 + 4",
@@ -2226,7 +2621,7 @@
           "color": "#4B5563",
           "mode": "bus",
           "origin": "Bodø lufthavn",
-          "destination": "Aspåsen",
+          "destination": "Kvartal 99",
           "departureTime": "15:45",
           "arrivalTime": "15:47",
           "durationMinutes": 2
@@ -2236,303 +2631,11 @@
           "lineCode": "4",
           "color": "#4B5563",
           "mode": "bus",
-          "origin": "Aspåsen",
+          "origin": "Kvartal 99",
           "destination": "Bodø stasjon",
-          "departureTime": "15:49",
+          "departureTime": "15:50",
           "arrivalTime": "15:55",
-          "durationMinutes": 6
-        }
-      ],
-      "transferStations": [
-        "Søndre gate Regionbuss",
-        "Trondheim lufthavn",
-        "Trondheim lufthavn",
-        "Bodø lufthavn",
-        "Bodø lufthavn",
-        "Aspåsen"
-      ],
-      "date": "2026-12-03"
-    },
-    {
-      "id": "2026-12-04-no-entur-2026-12-04-0-2026-12-04T09:16:00+01:00",
-      "country": "norway",
-      "operator": "SJ Nord",
-      "service": "R70 + foot + Oslo-Trondheim + Oslo-Bodø + foot + 1 + 4",
-      "trainType": "R70",
-      "durationMinutes": 339,
-      "departureTime": "09:16",
-      "arrivalTime": "14:55",
-      "origin": "Trondheim S",
-      "destination": "Bodø stasjon",
-      "direct": false,
-      "stops": [],
-      "realtime": false,
-      "lineColor": "#8B1D3D",
-      "legs": [
-        {
-          "lineName": "R70",
-          "lineCode": "R70",
-          "color": "#8B1D3D",
-          "mode": "rail",
-          "origin": "Trondheim S",
-          "destination": "Trondheim lufthavn stasjon",
-          "departureTime": "09:16",
-          "arrivalTime": "09:52",
-          "durationMinutes": 36
-        },
-        {
-          "lineName": "foot",
-          "color": "#4B5563",
-          "mode": "foot",
-          "origin": "Trondheim lufthavn stasjon",
-          "destination": "Trondheim lufthavn",
-          "departureTime": "09:52",
-          "arrivalTime": "09:55",
-          "durationMinutes": 4
-        },
-        {
-          "lineName": "Oslo-Trondheim",
-          "lineCode": null,
-          "color": "#4B5563",
-          "mode": "air",
-          "origin": "Trondheim lufthavn",
-          "destination": "Oslo lufthavn",
-          "departureTime": "10:40",
-          "arrivalTime": "11:40",
-          "durationMinutes": 60
-        },
-        {
-          "lineName": "Oslo-Bodø",
-          "lineCode": null,
-          "color": "#4B5563",
-          "mode": "air",
-          "origin": "Oslo lufthavn",
-          "destination": "Bodø lufthavn",
-          "departureTime": "12:45",
-          "arrivalTime": "14:20",
-          "durationMinutes": 95
-        },
-        {
-          "lineName": "foot",
-          "color": "#4B5563",
-          "mode": "foot",
-          "origin": "Bodø lufthavn",
-          "destination": "Bodø lufthavn",
-          "departureTime": "14:35",
-          "arrivalTime": "14:35",
-          "durationMinutes": 0
-        },
-        {
-          "lineName": "1",
-          "lineCode": "1",
-          "color": "#4B5563",
-          "mode": "bus",
-          "origin": "Bodø lufthavn",
-          "destination": "Aspåsen",
-          "departureTime": "14:40",
-          "arrivalTime": "14:42",
-          "durationMinutes": 2
-        },
-        {
-          "lineName": "4",
-          "lineCode": "4",
-          "color": "#4B5563",
-          "mode": "bus",
-          "origin": "Aspåsen",
-          "destination": "Bodø stasjon",
-          "departureTime": "14:49",
-          "arrivalTime": "14:55",
-          "durationMinutes": 6
-        }
-      ],
-      "transferStations": [
-        "Trondheim lufthavn stasjon",
-        "Trondheim lufthavn",
-        "Oslo lufthavn",
-        "Bodø lufthavn",
-        "Bodø lufthavn",
-        "Aspåsen"
-      ],
-      "date": "2026-12-04"
-    },
-    {
-      "id": "2026-12-04-no-entur-2026-12-04-2-2026-12-04T11:56:00+01:00",
-      "country": "norway",
-      "operator": "AtB",
-      "service": "70 + foot + Bodø-Trondheim + foot + 2 + 4",
-      "trainType": "70",
-      "durationMinutes": 239,
-      "departureTime": "11:56",
-      "arrivalTime": "15:55",
-      "origin": "Trondheim S",
-      "destination": "Bodø stasjon",
-      "direct": false,
-      "stops": [],
-      "realtime": false,
-      "lineColor": "#4B5563",
-      "legs": [
-        {
-          "lineName": "70",
-          "lineCode": "70",
-          "color": "#4B5563",
-          "mode": "bus",
-          "origin": "Trondheim S",
-          "destination": "Trondheim lufthavn",
-          "departureTime": "11:56",
-          "arrivalTime": "12:46",
-          "durationMinutes": 50
-        },
-        {
-          "lineName": "foot",
-          "color": "#4B5563",
-          "mode": "foot",
-          "origin": "Trondheim lufthavn",
-          "destination": "Trondheim lufthavn",
-          "departureTime": "12:46",
-          "arrivalTime": "12:50",
           "durationMinutes": 5
-        },
-        {
-          "lineName": "Bodø-Trondheim",
-          "lineCode": null,
-          "color": "#4B5563",
-          "mode": "air",
-          "origin": "Trondheim lufthavn",
-          "destination": "Bodø lufthavn",
-          "departureTime": "13:30",
-          "arrivalTime": "15:25",
-          "durationMinutes": 115
-        },
-        {
-          "lineName": "foot",
-          "color": "#4B5563",
-          "mode": "foot",
-          "origin": "Bodø lufthavn",
-          "destination": "Bodø lufthavn",
-          "departureTime": "15:40",
-          "arrivalTime": "15:40",
-          "durationMinutes": 0
-        },
-        {
-          "lineName": "2",
-          "lineCode": "2",
-          "color": "#4B5563",
-          "mode": "bus",
-          "origin": "Bodø lufthavn",
-          "destination": "Aspåsen",
-          "departureTime": "15:45",
-          "arrivalTime": "15:47",
-          "durationMinutes": 2
-        },
-        {
-          "lineName": "4",
-          "lineCode": "4",
-          "color": "#4B5563",
-          "mode": "bus",
-          "origin": "Aspåsen",
-          "destination": "Bodø stasjon",
-          "departureTime": "15:49",
-          "arrivalTime": "15:55",
-          "durationMinutes": 6
-        }
-      ],
-      "transferStations": [
-        "Trondheim lufthavn",
-        "Trondheim lufthavn",
-        "Bodø lufthavn",
-        "Bodø lufthavn",
-        "Aspåsen"
-      ],
-      "date": "2026-12-04"
-    },
-    {
-      "id": "2026-12-04-no-entur-2026-12-04-1-2026-12-04T12:02:05+01:00",
-      "country": "norway",
-      "operator": "Entur",
-      "service": "foot + FB73 + foot + Bodø-Trondheim + foot + 2 + 4",
-      "durationMinutes": 233,
-      "departureTime": "12:02",
-      "arrivalTime": "15:55",
-      "origin": "Trondheim S",
-      "destination": "Bodø stasjon",
-      "direct": false,
-      "stops": [],
-      "realtime": false,
-      "lineColor": "#4B5563",
-      "legs": [
-        {
-          "lineName": "foot",
-          "color": "#4B5563",
-          "mode": "foot",
-          "origin": "Trondheim S",
-          "destination": "Søndre gate Regionbuss",
-          "departureTime": "12:02",
-          "arrivalTime": "12:06",
-          "durationMinutes": 4
-        },
-        {
-          "lineName": "FB73",
-          "lineCode": "FB73",
-          "color": "#4B5563",
-          "mode": "bus",
-          "origin": "Søndre gate Regionbuss",
-          "destination": "Trondheim lufthavn",
-          "departureTime": "12:06",
-          "arrivalTime": "12:50",
-          "durationMinutes": 44
-        },
-        {
-          "lineName": "foot",
-          "color": "#4B5563",
-          "mode": "foot",
-          "origin": "Trondheim lufthavn",
-          "destination": "Trondheim lufthavn",
-          "departureTime": "12:50",
-          "arrivalTime": "12:51",
-          "durationMinutes": 2
-        },
-        {
-          "lineName": "Bodø-Trondheim",
-          "lineCode": null,
-          "color": "#4B5563",
-          "mode": "air",
-          "origin": "Trondheim lufthavn",
-          "destination": "Bodø lufthavn",
-          "departureTime": "13:30",
-          "arrivalTime": "15:25",
-          "durationMinutes": 115
-        },
-        {
-          "lineName": "foot",
-          "color": "#4B5563",
-          "mode": "foot",
-          "origin": "Bodø lufthavn",
-          "destination": "Bodø lufthavn",
-          "departureTime": "15:40",
-          "arrivalTime": "15:40",
-          "durationMinutes": 0
-        },
-        {
-          "lineName": "2",
-          "lineCode": "2",
-          "color": "#4B5563",
-          "mode": "bus",
-          "origin": "Bodø lufthavn",
-          "destination": "Aspåsen",
-          "departureTime": "15:45",
-          "arrivalTime": "15:47",
-          "durationMinutes": 2
-        },
-        {
-          "lineName": "4",
-          "lineCode": "4",
-          "color": "#4B5563",
-          "mode": "bus",
-          "origin": "Aspåsen",
-          "destination": "Bodø stasjon",
-          "departureTime": "15:49",
-          "arrivalTime": "15:55",
-          "durationMinutes": 6
         }
       ],
       "transferStations": [
@@ -2541,9 +2644,9 @@
         "Trondheim lufthavn",
         "Bodø lufthavn",
         "Bodø lufthavn",
-        "Aspåsen"
+        "Kvartal 99"
       ],
-      "date": "2026-12-04"
+      "date": "2026-12-17"
     }
   ],
   "sourceMeta": {
@@ -2554,7 +2657,7 @@
     "sourceUrl": "https://api.entur.io/journey-planner/v3/graphql",
     "provider": "Entur AS",
     "country": "norway",
-    "fetchedAt": "2026-11-26T04:03:37.873Z",
+    "fetchedAt": "2026-12-09T07:43:58.726Z",
     "verified": true,
     "completeness": "full-timetable",
     "artifactVersion": 2
